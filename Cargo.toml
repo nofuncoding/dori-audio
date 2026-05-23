@@ -1,0 +1,17 @@
+[package]
+name = "dori-audio"
+version = "0.1.0"
+edition = "2024"
+description = "Audio format plugin for Godot 4.6 using godot-rust and rodio"
+license = "MIT"
+repository = "https://github.com/example/dori-audio"
+
+[lib]
+crate-type = ["cdylib"]
+name = "dori_audio"
+
+[dependencies]
+godot = { version = "0.5", features = ["experimental-threads"] }
+godot-core = "0.5"
+rodio = { version = "0.22", features = ["symphonia-all", "minimp3"] }
+symphonia-core = "0.5"

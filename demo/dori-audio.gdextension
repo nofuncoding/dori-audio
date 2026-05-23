@@ -1,0 +1,14 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = "4.6"
+reloadable = true
+
+[libraries]
+linux.debug.x86_64 = "res://../target/debug/libdori_audio.so"
+linux.release.x86_64 = "res://../target/release/libdori_audio.so"
+windows.debug.x86_64 = "res://../target/debug/dori_audio.dll"
+windows.release.x86_64 = "res://../target/release/dori_audio.dll"
+macos.debug = "res://../target/debug/libdori_audio.dylib"
+macos.release = "res://../target/release/libdori_audio.dylib"
+macos.debug.arm64 = "res://../target/debug/libdori_audio.dylib"
+macos.release.arm64 = "res://../target/release/libdori_audio.dylib"

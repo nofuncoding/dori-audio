@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://8r2dqye8m61v"]
+
+[ext_resource type="Script" uid="uid://qg70foo2nm11" path="res://demo_player.gd" id="1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ig7tw"]
+font_size = 28
+
+[node name="Main" type="Control" unique_id=2046221373 node_paths=PackedStringArray("_label", "_btn_load", "_btn_play", "_btn_stop", "_current_file_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+_label = NodePath("Panel/VBoxContainer/StatusLabel")
+_btn_load = NodePath("Panel/VBoxContainer/LoadButton")
+_btn_play = NodePath("Panel/VBoxContainer/HBoxContainer/PlayButton")
+_btn_stop = NodePath("Panel/VBoxContainer/HBoxContainer/StopButton")
+_current_file_label = NodePath("Panel/VBoxContainer/CurrentFile")
+
+[node name="Panel" type="Panel" parent="." unique_id=1760308670]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1889125284]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -116.0
+offset_top = -20.0
+offset_right = 116.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="Panel/VBoxContainer" unique_id=120539966]
+layout_mode = 2
+text = "Dori Audio Demo"
+label_settings = SubResource("LabelSettings_ig7tw")
+horizontal_alignment = 1
+
+[node name="_spacer" type="Control" parent="Panel/VBoxContainer" unique_id=1225809840]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+
+[node name="CurrentFile" type="Label" parent="Panel/VBoxContainer" unique_id=1160286112]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "No file loaded"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="_spacer2" type="Control" parent="Panel/VBoxContainer" unique_id=1733256076]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="LoadButton" type="Button" parent="Panel/VBoxContainer" unique_id=707269369]
+layout_mode = 2
+text = "Load Audio File..."
+
+[node name="_spacer3" type="Control" parent="Panel/VBoxContainer" unique_id=1427394213]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1730682696]
+layout_mode = 2
+alignment = 1
+
+[node name="PlayButton" type="Button" parent="Panel/VBoxContainer/HBoxContainer" unique_id=1852247870]
+layout_mode = 2
+text = "Play"
+
+[node name="StopButton" type="Button" parent="Panel/VBoxContainer/HBoxContainer" unique_id=912190166]
+layout_mode = 2
+text = "Stop
+"
+
+[node name="_spacer4" type="Control" parent="Panel/VBoxContainer" unique_id=384457926]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="Panel/VBoxContainer" unique_id=1835244337]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
